@@ -1,0 +1,1 @@
+"In terms of a voluntary departure, that sounds good because I'd like to come back here, but maybe when my daughters are a bit older. I don't want them to have to move to a country like the countries I'm from. I'd rather they stay here and grow up here, with you, the Americans, because I know they'll be safe."
