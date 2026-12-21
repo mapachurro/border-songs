@@ -5,8 +5,8 @@
 BORDER SONGS | EDITORIAL STATUS
 ================================
 
-Songs discovered: 39
-Songs parsed:     39
+Songs discovered: 40
+Songs parsed:     40
 Parse errors:     0
 TODOs found:      23
 
@@ -14,19 +14,19 @@ TRANSLATIONS
 
 complete   18
 partial    0
-missing    21
+missing    22
 ERROR      0
 
 EDITORIAL COVERAGE
 
 Type        Written  Empty  Absent
 ----------  -------  -----  ------
-analysis    20       19     0
-commentary  4        14     21
-notes       20       18     1
-gonzo       3        0      36
-findings    17       1      21
-photo       19       2      18
+analysis    21       19     0
+commentary  4        14     22
+notes       20       19     1
+gonzo       3        0      37
+findings    17       1      22
+photo       19       2      19
 
 SONG-BY-SONG STATUS
 
@@ -41,7 +41,8 @@ Free Mexican Air Force           missing      ○         ○           ○     
 Mexicali Blues                   complete     ✓         ○           ✓      ·      ·         ✓
 Romance in Durango               complete     ✓         ·           ✓      ·      ·         ✓
 Return of the Grievous Angel     missing      ○         ○           ✓      ·      ·         ✓
-Crossing the bar                 complete     ○         ○           ✓      ·      ·         ○
+Woodstock                        missing      ○         ·           ○      ·      ·         ·
+Crossing the bar                 complete     ✓         ○           ✓      ·      ·         ○
 Boulder to Birmingham            complete     ○         ○           ✓      ·      ·         ·
 Farther Along                    missing      ✓         ○           ○      ·      ·         ·
 At the dark end of the street    missing      ✓         ○           ○      ·      ·         ·

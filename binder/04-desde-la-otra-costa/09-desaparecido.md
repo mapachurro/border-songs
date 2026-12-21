@@ -75,6 +75,10 @@ Deprisa deprisa a rumbo perdido
 
 ## Target
 
+They call me the disappeared
+When he's arrived, he's already gone
+Flying in, flying out
+
 :::
 
 :::analysis
@@ -82,6 +86,24 @@ Deprisa deprisa a rumbo perdido
 :::
 
 :::notes{title="Translator's notes"}
+
+### desaparecido
+
+This is a whole topic in and of itself, already invoked in [Buscando America](../03-alcanzar-la-ribera/02-buscando-america.md). Essentially, there arose a transitive usage of the Spanish verb "desaparecer", meaning "to disappear".
+
+`TODO`: determine whether this verb, in Spanish, was transitive or intransitive prior to the... 70s? At what point did it become used in a transitive way?
+
+This was used to describe the disappearances of persons who didn't just,
+
+### implicit, non-present subject
+
+An interesting aspect of this song is that Manu uses the conjugation power of Spanish to establish the subject, without explicitly stating the pronoun.
+
+It's more expansive than that, though, because he uses the past participle form, declined (?) in the singular masculine, to link to that same absent (!) "yo".
+
+I am present --and never do I say that I am.
+
+### volando vengo, volando voy
 
 :::
 
